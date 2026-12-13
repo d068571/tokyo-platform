@@ -15,4 +15,6 @@ npm ci
 npm run dev
 ```
 
+Also in this repository: [a 7-Eleven at night](seven-eleven/), built with the same methods, and [notes on how the station was built](docs/HOW-IT-WAS-BUILT.md).
+
 [MIT License](LICENSE) · [CC0 asset credits](CREDITS.md)
